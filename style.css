@@ -1,0 +1,49 @@
+/* .bg {
+    background-color: lightblue;
+    width: 300px;
+    height: 300px;
+    overflow: scroll;
+} */
+
+/* .container {
+    background-color: lightgreen;
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+} */
+
+/* .cnt {
+    background-color: lightgoldenrodyellow;
+    width: 350px;
+    height: 350px;
+    overflow-x: scroll;
+}
+
+.inr {
+    background-color: lightsalmon;
+    width: 1600px;
+    ;
+} */
+
+.c1 {
+    background-color: tomato;
+    width: 800px;
+    height: 200px;
+}
+
+.c2 {
+    background-color: whitesmoke;
+    width: 800px;
+    height: 200px
+}
+
+.c3 {
+    background-color: green;
+    width: 800px;
+    height: 200px;
+}
+
+.inline {
+    display: inline-block;
+    background-color: lightcoral;
+}
