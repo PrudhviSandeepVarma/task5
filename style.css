@@ -1,18 +1,18 @@
-/* .bg {
+.bg {
     background-color: lightblue;
     width: 300px;
     height: 300px;
     overflow: scroll;
-} */
+}
 
-/* .container {
+.container {
     background-color: lightgreen;
     width: 300px;
     height: 300px;
     overflow: hidden;
-} */
+}
 
-/* .cnt {
+.cnt {
     background-color: lightgoldenrodyellow;
     width: 350px;
     height: 350px;
@@ -23,7 +23,7 @@
     background-color: lightsalmon;
     width: 1600px;
     ;
-} */
+}
 
 .c1 {
     background-color: tomato;
